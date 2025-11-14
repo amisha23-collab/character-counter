@@ -1,0 +1,26 @@
+
+      textarea {
+        transition: opacity 0.4s ease, transform 0.3s ease;
+      }
+      textarea.disabled {
+        opacity: 0.6;
+        transform: scale(0.98);
+        pointer-events: none;
+      }
+      #banner {
+        transition: all 0.4s ease;
+      }
+      #banner.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      #copyMessage {
+        opacity: 0;
+        transform: translateY(5px);
+        transition: all 0.3s ease;
+      }
+      #copyMessage.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    
